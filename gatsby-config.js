@@ -8,7 +8,7 @@ module.exports = {
       'Elizabeth Nadiv, MD is an experienced pediatrician who works at Kaiser in Daly City. This blog focuses on nutrition, sleep, parenting, and overall wellness.',
     siteUrl: 'https://www.drnadiv.com/',
     social: {
-      twitter: 'TODO:'
+      twitter: ''
     }
   },
   plugins: [
@@ -102,13 +102,35 @@ module.exports = {
       resolve: 'gatsby-plugin-categories',
       options: {
         templatePath: path.join(__dirname, '/src/templates/category.js'),
-        prefix: '/categories/'
+        prefix: '/categories/',
+        query: `{
+          allMarkdownRemark(filter: { frontmatter: { isVisible: { ne: "no" } } }) {
+            edges {
+              node {
+                fields {
+                  category
+                }
+              }
+            }
+          }
+        }`
       }
     },
     {
       resolve: 'gatsby-plugin-tags',
       options: {
-        templatePath: path.join(__dirname, '/src/templates/tag.js')
+        templatePath: path.join(__dirname, '/src/templates/tag.js'),
+        query: `{
+          allMarkdownRemark(filter: { frontmatter: { isVisible: { ne: "no" } } }) {
+            edges {
+              node {
+                fields {
+                  tags
+                }
+              }
+            }
+          }
+        }`
       }
     },
 
@@ -117,7 +139,6 @@ module.exports = {
       options: {
         pathToConfigModule: 'src/utils/typography'
       }
-    },
-    'gatsby-plugin-sass'
+    }
   ]
 }
