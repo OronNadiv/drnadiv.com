@@ -1,6 +1,5 @@
 import neostandard from 'neostandard'
 import reactPlugin from 'eslint-plugin-react'
-import markdownPlugin from '@eslint/markdown'
 
 export default [
   ...neostandard({
@@ -8,9 +7,6 @@ export default [
   }),
   reactPlugin.configs.flat.recommended,
   {
-    plugins: {
-      markdown: markdownPlugin
-    },
     settings: {
       react: {
         version: 'detect'
