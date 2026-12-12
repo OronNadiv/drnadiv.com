@@ -12,6 +12,9 @@ const PostCard = ({ node, siteUrl }) => {
   const category =
     node.frontmatter.category &&
     _s(node.frontmatter.category).clean().titleize().value().replace(/_/g, ' ')
+  const categorySlug =
+    node.fields?.category ||
+    (node.frontmatter.category && node.frontmatter.category.toLowerCase())
   const linkUrl = `${siteUrl}${node.fields.slug}`
   return (
     <div
@@ -23,13 +26,14 @@ const PostCard = ({ node, siteUrl }) => {
           <div className="col-8 text-start">
             <div className="d-flex flex-column justify-content-between h-100">
               <div className="text-muted text-capitalize d-none d-sm-flex align-items-center mb-2 me-2">
-                <Link
-                  to={`/categories/${node.frontmatter.category}`}
-                  className="p-0"
-                >
-                  <h3 className="text-muted">{category}</h3>
-                </Link>
-                <h3 className="mx-2">·</h3>
+                {categorySlug && (
+                  <>
+                    <Link to={`/categories/${categorySlug}`} className="p-0">
+                      <h3 className="text-muted">{category}</h3>
+                    </Link>
+                    <h3 className="mx-2">·</h3>
+                  </>
+                )}
                 <h3>{node.frontmatter.date}</h3>
               </div>
               <Link to={node.fields.slug}>
