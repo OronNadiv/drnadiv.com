@@ -1,26 +1,11 @@
 import './index.scss'
-import React, { useEffect } from 'react'
+import React from 'react'
 import { graphql, Link } from 'gatsby'
 import Layout from '../components/layout'
 import Seo from '../components/seo'
 import * as Scroll from 'react-scroll'
 import Section3 from '../components/section-3'
 import { getSrc } from 'gatsby-plugin-image'
-
-// Firebase modular SDK imports
-import { initializeApp } from 'firebase/app'
-import { getAnalytics } from 'firebase/analytics'
-
-const firebaseConfig = {
-  apiKey: 'AIzaSyC7vIjGwuSOdr0yDoMIKrgerPlWaL-yFLI',
-  authDomain: 'dr-nadiv.firebaseapp.com',
-  databaseURL: 'https://dr-nadiv.firebaseio.com',
-  projectId: 'dr-nadiv',
-  storageBucket: 'dr-nadiv.appspot.com',
-  messagingSenderId: '268607776968',
-  appId: '1:268607776968:web:3639471a5a4fd8f22fddfd',
-  measurementId: 'G-P1KNZQTJ42'
-}
 
 const ScrollLink = Scroll.Link
 
@@ -30,15 +15,6 @@ const Index = ({ data, location }) => {
   const siteTitle = data.site.siteMetadata.title
 
   const posts = data.allMarkdownRemark.edges
-
-  useEffect(() => {
-    try {
-      const app = initializeApp(firebaseConfig)
-      getAnalytics(app)
-    } catch (e) {
-      console.error('Firebase initialization error', e)
-    }
-  }, [])
 
   const bgImageSrc = getSrc(data.mainImage)
 
