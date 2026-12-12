@@ -15,7 +15,7 @@ Your 6-month-old is ready to explore eating, can sleep on her own, and is going 
 
 ## Nutrition
 
-[It's time to start your baby on solids if you haven't already!](https://cl.kp.org/ncal/home/refcontainerpage.dam.html?damrefpath=/content/dam/clinicallibrary/ncal/clib/health_education/region/96440.pdf&q=solid%20food&context=searchkp) I recommend starting with different vegetable and fruit purees, but there is no clear order to introducing foods. The most important thing is to keep it texture appropriate.
+It's time to start your baby on solids if you haven't already! I recommend starting with different vegetable and fruit purees, but there is no clear order to introducing foods. The most important thing is to keep it texture appropriate.
 
 Be sure to incorporate **iron rich foods** (fortified baby cereal, lentils, beans, tofu, leafy greens) early on especially if you have been exclusively breastfeeding! Please also continue to give your baby a Vitamin D supplement if you are breastfeeding.
 
@@ -37,7 +37,7 @@ You also don't need to wait 3-5 days between each new food. **Variety is key!** 
 
 ![Feeding baby green](./51iZ57GZjJL.jpg)
 
-**Make sure to start finger foods after 1-2 months of purees!** Finger foods include small and soft pieces of fruits, vegetables, beans, tofu, lentils, thinly spread peanut butter on soft bread, and [Bamba](http://en.wikipedia.org/wiki/Bamba_%28snack%29) (peanut butter puffs). When deciding when to offer your baby finger foods, there are a few considerations.
+**Make sure to start finger foods after 1-2 months of purees!** Finger foods include small and soft pieces of fruits, vegetables, beans, tofu, lentils, thinly spread peanut butter on soft bread, and [Bamba](https://en.wikipedia.org/wiki/Bamba_%28snack%29) (peanut butter puffs). When deciding when to offer your baby finger foods, there are a few considerations.
 
 - Your baby should be able to “chew” using his/her gums to mash foods
 - Your baby can sit up unassisted. A baby eating finger foods is more likely to choke and being reclined or supported may only increase this risk.

@@ -6,7 +6,7 @@ description: 'A well-planned plant-based diet is health-promoting and safe for c
 featuredImage: './child-559415_1920.jpg' #https://pixabay.com/photos/child-eating-corn-health-kid-boy-559415/
 category: nutrition
 tags:
-  - plant_based
+  - plant-based
   - nutrition
 ---
 
