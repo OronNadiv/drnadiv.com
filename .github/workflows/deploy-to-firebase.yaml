@@ -3,18 +3,21 @@ on:
   push:
     branches:
       - main
+permissions:
+  contents: read
 jobs:
   main:
     name: Deploy to Firebase
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@master
-      - uses: actions/setup-node@v3
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: '22'
-      - run: npm install
+          cache: 'npm'
+      - run: npm ci
       - run: npm run build
-      - uses: w9jds/setup-firebase@main
+      - uses: w9jds/setup-firebase@869785322147e6a53d463a55db0a5af1b4ce4ba6 # main
         with:
           tools-version: 15.15.0
           firebase_token: ${{ secrets.FIREBASE_TOKEN }}
