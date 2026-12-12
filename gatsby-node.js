@@ -2,14 +2,10 @@ const path = require('path')
 const { createFilePath } = require('gatsby-source-filesystem')
 
 exports.onCreateWebpackConfig = ({ stage, actions }) => {
-  const config = {
-    externals: {
-      jquery: 'jQuery' // important: 'Q' capitalized
-    }
-  }
+  const config = {}
 
   if (stage === 'build-html' || stage === 'develop-html') {
-    Object.assign(config.externals, {
+    config.externals = {
       crypto: 'commonjs crypto',
       stream: 'commonjs stream',
       util: 'commonjs util',
@@ -20,7 +16,7 @@ exports.onCreateWebpackConfig = ({ stage, actions }) => {
       assert: 'commonjs assert',
       fs: 'commonjs fs',
       path: 'commonjs path'
-    })
+    }
   } else {
     config.resolve = {
       fallback: {

@@ -6,21 +6,21 @@ export default function HTML(props) {
   return (
     <html {...props.htmlAttributes}>
       <head>
-        <title>Elizabeth Nadiv MD</title>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <meta charSet="utf-8" />
         <meta httpEquiv="x-ua-compatible" content="ie=edge" />
         {props.headComponents}
         <link
-          href="https://fonts.googleapis.com/css?family=Lato:100,400%7CPlayfair+Display"
+          href="https://fonts.googleapis.com/css?family=Lato:100,400&display=swap"
           rel="stylesheet"
         />
         <link
           rel="stylesheet"
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+          integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+          crossOrigin="anonymous"
+          referrerPolicy="no-referrer"
         />
-        <link rel="stylesheet" type="text/css" href="/styles/animate.min.css" />
       </head>
       <body {...props.bodyAttributes}>
         <ErrorBoundary>
@@ -35,11 +35,6 @@ export default function HTML(props) {
           />
           {props.postBodyComponents}
         </ErrorBoundary>
-        <script
-          src="https://code.jquery.com/jquery-3.5.1.min.js"
-          integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0="
-          crossOrigin="anonymous"
-        ></script>
       </body>
     </html>
   )
