@@ -10,7 +10,7 @@ Link: [www.DrNadiv.com](https://www.drnadiv.com)
 - Bootstrap v5
 - Firebase hosting
 - Firebase analytics
-- CircleCI
+- GitHub Actions
 - Sentry.io
 - Cloudflare (DNS, caching and DDoS protection)
 - Google analytics
