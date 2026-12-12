@@ -44,11 +44,8 @@ const BlogPostTemplate = ({ data, location, pageContext }) => {
             </ul>
           </div>
           <div className="top-post">
+            <h1>{post.frontmatter.title}</h1>
             <span className="date">{post.frontmatter.date}</span>
-            {/* eslint-disable-next-line jsx-a11y/anchor-is-valid */}
-            <a href="#">
-              <h1>{post.frontmatter.title}</h1>
-            </a>
           </div>
         </div>
 
@@ -67,7 +64,11 @@ const BlogPostTemplate = ({ data, location, pageContext }) => {
                     <div className="d-flex justify-content-end social bg-white py-2 pe-3 me-3">
                       <div className="share">
                         <span>share</span>
-                        <TwitterShareButton url={linkUrl} className="d-inline">
+                        <TwitterShareButton
+                          url={linkUrl}
+                          title={post.frontmatter.title}
+                          className="d-inline"
+                        >
                           <i className="fa-brands fa-x-twitter" />
                         </TwitterShareButton>
                         <FacebookShareButton url={linkUrl} className="d-inline">

@@ -5,21 +5,18 @@ import './layout.scss'
 
 class Layout extends React.Component {
   render() {
-    const { location, children } = this.props
-    const rootPath = `${__PATH_PREFIX__}/`
-    let header
-
-    if (location.pathname === rootPath) {
-      header = <></>
-    } else {
-      header = <></>
-    }
+    const { children } = this.props
     return (
       <>
         <div className="position-absolute" style={{ zIndex: 9999 }}>
           <div className="position-relative">
             <ScrollToTop showUnder={100} duration={800}>
-              <span className="scrolltop">
+              <span
+                className="scrolltop"
+                role="button"
+                tabIndex={0}
+                aria-label="Scroll to top"
+              >
                 <i className="fa-solid fa-chevron-up mt-2" aria-hidden="true" />
               </span>
             </ScrollToTop>
@@ -27,7 +24,6 @@ class Layout extends React.Component {
         </div>
 
         <Disclaimer />
-        {header}
         {children}
         <footer>
           <p>

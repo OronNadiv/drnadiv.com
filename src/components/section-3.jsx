@@ -17,8 +17,12 @@ const index = ({
         <div id="posts-list" className="container-fluid">
           <div className="row">
             <div className="col-12 col-lg-8 text-center order-last order-lg-first">
-              {posts.map(({ node }, index) => (
-                <PostCard key={index} node={node} siteUrl={siteUrl} />
+              {posts.map(({ node }) => (
+                <PostCard
+                  key={node.fields.slug}
+                  node={node}
+                  siteUrl={siteUrl}
+                />
               ))}
             </div>
             <div className="col-12 col-lg-4 order-first order-lg-last">

@@ -256,7 +256,7 @@ p {
   font-weight: 500;
   display: block;
   text-transform: uppercase;
-  color: #ccc
+  color: #555;
 }
 
 .blank {
@@ -291,9 +291,17 @@ p {
       padding-right: 5px
     }
 
-    div {
-      outline: none;
+    button {
+      background: transparent;
+      border: 0;
+      padding: 0;
+      color: inherit;
       cursor: pointer;
+
+      &:focus-visible {
+        outline: 2px solid #38908d;
+        outline-offset: 2px;
+      }
     }
   }
 }
@@ -312,36 +320,32 @@ p {
 
 
 @media only screen and (max-width: 768px) {
-  .fa-bars {
-    font-size: 20px;
-    position: absolute;
-    top: 40px;
-    right: 30px;
-    display: block;
-    color: #38908d
-  }
-
   .nav {
-    flex-direction: column
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 1rem;
+    padding: 15px;
+
+    .brand {
+      font-size: 1.5rem;
+    }
   }
 
   .icons {
-    display: none;
-    margin-top: 10px;
-    background: #fff;
-    box-shadow: 0 1px 2px 0 #797979;
-    position: absolute;
-    left: 25px;
-    right: 25px;
-    top: 75px;
+    display: flex;
+    position: static;
+    background: transparent;
+    box-shadow: none;
+    margin: 0;
 
     li {
-      display: block !important;
-      padding: 5px 15px
+      display: inline-block;
+      padding: 0 8px 0 0;
     }
 
     a {
-      border: 0
+      border: 0;
     }
   }
 }
@@ -452,7 +456,7 @@ p {
     }
 
     strong {
-      font-family: Nunito, sans-serif;
+      font-weight: 700;
     }
 
     p {

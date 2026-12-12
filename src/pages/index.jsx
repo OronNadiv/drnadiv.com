@@ -1,6 +1,6 @@
 import './index.scss'
 import React, { useEffect } from 'react'
-import { graphql } from 'gatsby'
+import { graphql, Link } from 'gatsby'
 import Layout from '../components/layout'
 import Seo from '../components/seo'
 import * as Scroll from 'react-scroll'
@@ -47,7 +47,7 @@ const Index = ({ data, location }) => {
       <div className="main main-page">
         <div className="nav">
           <div className="brand">
-            <a href="/">Elizabeth Nadiv MD</a>
+            <Link to="/">Elizabeth Nadiv MD</Link>
           </div>
         </div>
         <div
@@ -60,7 +60,7 @@ const Index = ({ data, location }) => {
           }}
         >
           <div className="content">
-            <h2>The Well Child</h2>
+            <h1>The Well Child</h1>
             <p>Advice for my patients and their families.</p>
             <ScrollLink
               href="#"
@@ -77,6 +77,7 @@ const Index = ({ data, location }) => {
               href="#"
               className="scroll"
               to="posts-list"
+              aria-label="Scroll to articles"
               smooth
               duration={800}
             >

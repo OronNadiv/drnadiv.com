@@ -30,7 +30,7 @@ const PostsSidebar = ({ posts, profileImage }) => {
   }, [posts])
 
   return (
-    <div className="cell author px-auto pt-3 pb-5">
+    <div className="cell author mx-auto pt-3 pb-5">
       <div className="d-flex justify-content-center">
         <GatsbyImage
           className="image"
@@ -38,7 +38,7 @@ const PostsSidebar = ({ posts, profileImage }) => {
           alt="Profile"
         />
       </div>
-      <h1 className="pt-3">About Me</h1>
+      <h2 className="pt-3">About Me</h2>
       <p>
         I am a{' '}
         <a
