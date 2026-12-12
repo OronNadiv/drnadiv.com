@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react'
+import React from 'react'
 import { graphql, Link } from 'gatsby'
 import Layout from '../components/layout'
 import Seo from '../components/seo'
@@ -7,19 +7,15 @@ import Section3 from '../components/section-3'
 
 const mainImage = '/images/main.png'
 
+const formatCategoryName = (category) =>
+  _s(category || '')
+    .clean()
+    .titleize()
+    .value()
+    .replace(/_/g, ' ')
+
 const CategoryTemplate = ({ location, pageContext, data }) => {
-  const [category, setCategory] = useState()
-
-  useEffect(() => {
-    const { category } = pageContext
-    const categoryPretty = _s(category)
-      .clean()
-      .titleize()
-      .value()
-      .replace(/_/g, ' ')
-    setCategory(categoryPretty)
-  }, [pageContext])
-
+  const category = formatCategoryName(pageContext.category)
   const posts = data.allMarkdownRemark.edges
 
   const title = `Category "${category}"`
@@ -30,10 +26,10 @@ const CategoryTemplate = ({ location, pageContext, data }) => {
           posts={posts}
           allCategoriesAndTags={data.allCategoriesAndTags}
           siteUrl={data.site.siteMetadata.siteUrl}
-          profileImage={data.profileImage.childImageSharp.fluid}
+          profileImage={data.profileImage}
         >
-          <div className="mx-5">
-            <div className="rounded bg-white mb-5 py-5 px-5 col d-flex justify-content-between">
+          <div className="mx-2 mx-md-5">
+            <div className="rounded bg-white mb-5 py-4 px-3 px-md-5 col d-flex justify-content-between align-items-center flex-wrap gap-2">
               <div className="brand">
                 <h5 className="d-inline text-black-50">Category: </h5>
                 <h2 className="d-inline text-capitalize">
@@ -62,18 +58,20 @@ export const pageQuery = graphql`
       name: { eq: "profile" }
     ) {
       childImageSharp {
-        fluid(maxWidth: 1400) {
-          ...GatsbyImageSharpFluid
-        }
+        gatsbyImageData(width: 250, layout: CONSTRAINED)
       }
     }
     allCategoriesAndTags: allMarkdownRemark(
-      sort: { fields: [frontmatter___date], order: DESC }
+      sort: { frontmatter: { date: DESC } }
       limit: 1000
       filter: { frontmatter: { isVisible: { ne: "no" } } }
     ) {
       edges {
         node {
+          fields {
+            category
+            tags
+          }
           frontmatter {
             category
             tags
@@ -82,7 +80,7 @@ export const pageQuery = graphql`
       }
     }
     allMarkdownRemark: allMarkdownRemark(
-      sort: { fields: [frontmatter___date], order: DESC }
+      sort: { frontmatter: { date: DESC } }
       limit: 1000
       filter: {
         fields: { category: { eq: $category } }
@@ -94,6 +92,7 @@ export const pageQuery = graphql`
         node {
           fields {
             slug
+            category
           }
           excerpt
           timeToRead
@@ -105,9 +104,7 @@ export const pageQuery = graphql`
             tags
             featuredImage {
               childImageSharp {
-                fluid(maxWidth: 230) {
-                  ...GatsbyImageSharpFluid
-                }
+                gatsbyImageData(width: 230, layout: CONSTRAINED)
               }
             }
           }
@@ -118,12 +115,7 @@ export const pageQuery = graphql`
 `
 
 export const Head = ({ data, pageContext }) => {
-  const { category } = pageContext
-  const categoryPretty = _s(category)
-    .clean()
-    .titleize()
-    .value()
-    .replace(/_/g, ' ')
+  const categoryPretty = formatCategoryName(pageContext.category)
   const siteUrl = data.site.siteMetadata.siteUrl
   const title = `Category "${categoryPretty}"`
   return <Seo title={title} image={`${siteUrl}${mainImage}`} />

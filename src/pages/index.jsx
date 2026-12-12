@@ -127,6 +127,10 @@ export const pageQuery = graphql`
     ) {
       edges {
         node {
+          fields {
+            category
+            tags
+          }
           frontmatter {
             category
             tags
@@ -143,6 +147,7 @@ export const pageQuery = graphql`
           excerpt
           fields {
             slug
+            category
           }
           frontmatter {
             id

@@ -1,21 +1,16 @@
 import { GatsbyImage, getImage } from 'gatsby-plugin-image'
 import { Link } from 'gatsby'
-import React, { useEffect, useState } from 'react'
+import React, { useMemo } from 'react'
 import _s from 'underscore.string'
-import _ from 'underscore'
 import './posts-sidebar.scss'
 
 const PostsSidebar = ({ posts, profileImage }) => {
-  const [categories, setCategories] = useState({})
-  const [tags, setTags] = useState({})
-
-  useEffect(() => {
+  const categories = useMemo(() => {
     const categoriesCollection = {}
-    const tagsCollection = {}
     posts.forEach(({ node }) => {
       const category = node.frontmatter.category
       if (category) {
-        const categoryLink = category.toLowerCase()
+        const categoryLink = node.fields?.category || category.toLowerCase()
         const categoryText = _s(category)
           .clean()
           .titleize()
@@ -30,25 +25,8 @@ const PostsSidebar = ({ posts, profileImage }) => {
         }
         categoriesCollection[categoryLink].count += 1
       }
-      setCategories(categoriesCollection)
-
-      const tags = node.frontmatter.tags
-      tags &&
-        tags.forEach((tag) => {
-          const tagLink = tag.toLowerCase()
-          const tagText = _s(tag).clean().titleize().value().replace(/_/g, ' ')
-          if (!tagsCollection[tagLink]) {
-            tagsCollection[tagLink] = {
-              count: 0,
-              link: tagLink,
-              text: tagText,
-              order: _.random(Number.MAX_SAFE_INTEGER)
-            }
-          }
-          tagsCollection[tagLink].count += 1
-        })
-      setTags(tagsCollection)
     })
+    return categoriesCollection
   }, [posts])
 
   return (
@@ -87,10 +65,10 @@ const PostsSidebar = ({ posts, profileImage }) => {
           <ul className="list-unstyled widget_list my-3 ms-0">
             {Object.keys(categories)
               .sort(_s.naturalCmp)
-              .map((key, index) => {
+              .map((key) => {
                 const { link, text, count } = categories[key]
                 return (
-                  <li key={index}>
+                  <li key={key}>
                     <Link
                       to={`/categories/${link}`}
                       className="text-capitalize"
@@ -101,26 +79,6 @@ const PostsSidebar = ({ posts, profileImage }) => {
                 )
               })}
           </ul>
-        </div>
-
-        <div className="d-none">
-          <div className="widget mt-5">
-            <div className="sidebar_widget_title fw-bold text-uppercase">
-              Tags
-            </div>
-            <div className="blog_tag d-flex flex-row flex-wrap justify-content-center my-3 ">
-              {_.sortBy(Object.keys(tags), (key) => tags[key].order).map(
-                (key, index) => {
-                  const { link, text, count } = tags[key]
-                  return (
-                    <Link className="p-2 m-1" key={index} to={`/tags/${link}`}>
-                      {text} ({count})
-                    </Link>
-                  )
-                }
-              )}
-            </div>
-          </div>
         </div>
       </div>
     </div>

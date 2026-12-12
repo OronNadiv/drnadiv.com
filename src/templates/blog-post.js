@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react'
+import React from 'react'
 import { Link, graphql } from 'gatsby'
 import Layout from '../components/layout'
 import Seo from '../components/seo'
@@ -7,7 +7,6 @@ import FacebookShareButton from '../utils/FacebookShareButton'
 import TwitterShareButton from '../utils/TwitterShareButton'
 import PostTags from '../components/post-tags'
 import './blog-post.scss'
-import _ from 'underscore'
 import { getSrc } from 'gatsby-plugin-image'
 
 const BlogPostTemplate = ({ data, location, pageContext }) => {
@@ -17,11 +16,10 @@ const BlogPostTemplate = ({ data, location, pageContext }) => {
   const { previous, next } = pageContext
   const linkUrl = `${siteUrl}${post.fields.slug}`
 
-  const [tags, setTags] = useState([])
-
-  useEffect(() => {
-    setTags(_.shuffle(post.frontmatter.tags))
-  }, [post.frontmatter.tags])
+  const tags = (post.frontmatter.tags || []).map((label, i) => ({
+    label,
+    slug: post.fields?.tags?.[i] || label.toLowerCase()
+  }))
 
   return (
     <Layout location={location} title={siteTitle}>
@@ -183,6 +181,7 @@ export const pageQuery = graphql`
       html
       fields {
         slug
+        tags
       }
       frontmatter {
         id
