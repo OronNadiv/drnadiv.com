@@ -25,19 +25,19 @@ const PostCard = ({ node, siteUrl }) => {
         <div className="row">
           <div className="col-8 text-start">
             <div className="d-flex flex-column justify-content-between h-100">
-              <div className="text-muted text-capitalize d-none d-sm-flex align-items-center mb-2 me-2">
+              <div className="post-meta text-muted text-capitalize d-none d-sm-flex align-items-center mb-2 me-2">
                 {categorySlug && (
                   <>
                     <Link to={`/categories/${categorySlug}`} className="p-0">
-                      <h3 className="text-muted">{category}</h3>
+                      <span className="text-muted">{category}</span>
                     </Link>
-                    <h3 className="mx-2">·</h3>
+                    <span className="mx-2">·</span>
                   </>
                 )}
-                <h3>{node.frontmatter.date}</h3>
+                <span>{node.frontmatter.date}</span>
               </div>
               <Link to={node.fields.slug}>
-                <h1 className="m-0 fw-bold">{title}</h1>
+                <h2 className="m-0 fw-bold">{title}</h2>
                 <div className="text-black-50 mt-2 d-none d-sm-block">
                   <Truncate lines={2} ellipsis={<span>...</span>}>
                     {node.frontmatter.description || node.excerpt}
