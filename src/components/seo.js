@@ -59,16 +59,21 @@ function Seo({ description, lang, meta, title, image, children }) {
       content: metaDescription
     },
     {
-      name: 'fb:app_id',
-      content: 634731470264758
+      property: 'fb:app_id',
+      content: '634731470264758'
     }
   ].concat(meta)
   image && metaArray.push({ property: 'og:image', content: image })
 
+  const pageTitle =
+    title === site.siteMetadata.title
+      ? title
+      : `${title} | ${site.siteMetadata.title}`
+
   return (
     <>
       <html lang={lang} />
-      <title>{`${title} | ${site.siteMetadata.title}`}</title>
+      <title>{pageTitle}</title>
       {metaArray.map((m, i) => (
         <meta key={i} {...m} />
       ))}

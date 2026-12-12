@@ -102,7 +102,7 @@ const BlogPostTemplate = ({ data, location, pageContext }) => {
                               className="fa-solid fa-chevron-left text-muted me-3 mt-2"
                               style={{
                                 fontSize: '1.1em',
-                                webkitTextStrokeWidth: '1px'
+                                WebkitTextStrokeWidth: '1px'
                               }}
                             />
                             <div className="text-start">
@@ -127,7 +127,7 @@ const BlogPostTemplate = ({ data, location, pageContext }) => {
                               className="fa-solid fa-chevron-right text-muted ms-3 mt-2"
                               style={{
                                 fontSize: '1.1em',
-                                webkitTextStrokeWidth: '1px'
+                                WebkitTextStrokeWidth: '1px'
                               }}
                             />
                           </Link>
@@ -159,7 +159,7 @@ export const Head = ({ data }) => {
       title={post.frontmatter.title}
       description={post.frontmatter.description || post.excerpt}
       image={
-        post.frontmatter.featuredImage.publicURL &&
+        post.frontmatter.featuredImage?.publicURL &&
         `${siteUrl}${post.frontmatter.featuredImage.publicURL}`
       }
     />
@@ -175,20 +175,6 @@ export const pageQuery = graphql`
         title
         author
         siteUrl
-      }
-    }
-    allCategoriesAndTags: allMarkdownRemark(
-      sort: { fields: [frontmatter___date], order: DESC }
-      limit: 1000
-      filter: { frontmatter: { isVisible: { ne: "no" } } }
-    ) {
-      edges {
-        node {
-          frontmatter {
-            category
-            tags
-          }
-        }
       }
     }
     markdownRemark(fields: { slug: { eq: $slug } }) {
