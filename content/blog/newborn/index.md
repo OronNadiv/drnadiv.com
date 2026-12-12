@@ -26,7 +26,7 @@ Newborns are undoubtedly **terrifying**, especially if you are a **first time pa
 
 - The [umbilical cord](https://www.mayoclinic.org/healthy-lifestyle/infant-and-toddler-health/in-depth/umbilical-cord/art-20048250) falls off in the first couple of weeks of a baby’s life, on average at around 10 days of life. Once the cord falls off, it's safe to give your baby a bath.
 
-- [Umbilical hernias](http://www.childrenshospital.org/conditions-and-treatments/conditions/u/umbilical-hernia) are quite common, and as long as you can reduce them, most doctors recommend observing until kids are ready for kindergarten at which point it may make sense to correct it surgically
+- [Umbilical hernias](https://www.childrenshospital.org/conditions-and-treatments/conditions/u/umbilical-hernia) are quite common, and as long as you can reduce them, most doctors recommend observing until kids are ready for kindergarten at which point it may make sense to correct it surgically
 
 - Newborns don’t get very dirty, so you don’t need to bathe them more than 1-2 times per week
 

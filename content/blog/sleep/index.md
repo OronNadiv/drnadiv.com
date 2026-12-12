@@ -17,7 +17,7 @@ tags:
 - [Great Parenting Article on Self-Soothing](https://www.parents.com/baby/sleep/tips/five-ways-to-help-baby-sleep/): A Brief Step-By-Step Guide to Teach your Baby to Sleep
 - [Ideal Bedtime](https://www.weebeedreaming.com/my-blog/ideal-bedtime): The Importance of the Early Bedtime for Babies and Toddlers and How to Do It!
 - [Sleep Basics from Parenting Magazine](https://www.parents.com/toddlers-preschoolers/sleep/101/): Sleep Issues in Toddlers and Preschoolers and How To Fix Them
-- [Sleep Tips For Kids](http://sleepforkids.org/index.html): A Kid-Friendly Website that Educates Kids about Why They Need Sleep and How to Sleep Better
+- [Sleep Tips For Kids](https://sleepforkids.org/index.html): A Kid-Friendly Website that Educates Kids about Why They Need Sleep and How to Sleep Better
 - [Dr. Craig Canapari, Pediatric Sleep Specialist at Yale](https://drcraigcanapari.com/): Expert Advice for Solving Sleep Problems
 
 ![healthy sleep duration](./healthy-sleep-duration-large.jpg)

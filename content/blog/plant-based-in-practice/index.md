@@ -4,7 +4,7 @@ title: 'Whole Food Plant-Based Diets for Kids'
 date: '2020-12-02T00'
 description: 'How To Provide Optimal Nutrition While Feeding Children a Plant-Based Diet.'
 featuredImage: './featured.jpg'
-category: Nutrition
+category: nutrition
 tags:
   - nutrition
   - plant-based

@@ -10,7 +10,6 @@
   "dependencies": {
     "bootstrap": "^5.3.8",
     "classnames": "^2.5.1",
-    "crypto-browserify": "^3.12.1",
     "firebase": "^12.12.0",
     "gatsby": "^5.16.1",
     "gatsby-plugin-categories": "^2.3.7",
@@ -42,14 +41,10 @@
     "react-truncate": "^2.4.0",
     "react-typography": "^0.16.23",
     "sass": "^1.99.0",
-    "stream-browserify": "^3.0.0",
-    "typeface-merriweather": "^1.1.13",
-    "typeface-montserrat": "^1.1.13",
     "typography": "^0.16.24",
     "typography-theme-wordpress-2016": "^0.16.19",
     "underscore": "^1.13.8",
-    "underscore.string": "^3.3.6",
-    "util": "^0.12.5"
+    "underscore.string": "^3.3.6"
   },
   "devDependencies": {
     "neostandard": "^0.13.0",
