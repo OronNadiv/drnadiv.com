@@ -9,7 +9,7 @@ function twitterLink(url, { title, via, hashtags = [] }) {
     throw new Error('twitter.hashtags is not an array')
 
   return (
-    'https://twitter.com/share' +
+    'https://x.com/intent/tweet' +
     objectToGetParams({
       url,
       text: title,

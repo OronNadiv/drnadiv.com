@@ -40,6 +40,7 @@ function windowOpen(
     resizable: 'no',
     centerscreen: 'yes',
     chrome: 'yes',
+    ...(onClose ? {} : { noopener: 'yes', noreferrer: 'yes' }),
     ...configRest
   }
 
@@ -51,8 +52,9 @@ function windowOpen(
       .join(', ')
   )
 
+  let interval = null
   if (onClose) {
-    const interval = window.setInterval(() => {
+    interval = window.setInterval(() => {
       try {
         if (shareDialog === null || shareDialog.closed) {
           window.clearInterval(interval)
@@ -64,7 +66,7 @@ function windowOpen(
     }, 1000)
   }
 
-  return shareDialog
+  return { shareDialog, interval }
 }
 
 class ShareButton extends PureComponent {
@@ -95,9 +97,14 @@ class ShareButton extends PureComponent {
       opacity: 0.6
     },
     openWindow: true,
-    role: 'button',
-    windowPosition: 'windowCenter',
-    tabIndex: '0'
+    windowPosition: 'windowCenter'
+  }
+
+  componentWillUnmount() {
+    if (this.closeCheckInterval) {
+      window.clearInterval(this.closeCheckInterval)
+      this.closeCheckInterval = null
+    }
   }
 
   onClick = (e) => {
@@ -128,12 +135,6 @@ class ShareButton extends PureComponent {
     }
   }
 
-  onKeyDown = (e) => {
-    if (e.key === 'Enter' || e.key === 13 || e.key === ' ' || e.key === 32) {
-      this.onClick(e)
-    }
-  }
-
   openWindow = (link) => {
     const { windowPosition, onShareWindowClose, windowWidth, windowHeight } =
       this.props
@@ -146,7 +147,11 @@ class ShareButton extends PureComponent {
         : getBoxPositionOnScreenCenter(windowWidth, windowHeight))
     }
 
-    windowOpen(link, windowConfig, onShareWindowClose)
+    if (this.closeCheckInterval) {
+      window.clearInterval(this.closeCheckInterval)
+    }
+    const { interval } = windowOpen(link, windowConfig, onShareWindowClose)
+    this.closeCheckInterval = interval
   }
 
   link() {
@@ -162,9 +167,7 @@ class ShareButton extends PureComponent {
       disabled,
       disabledStyle,
       network,
-      role,
-      style,
-      tabIndex
+      style
     } = this.props
 
     const classes = cx(
@@ -177,23 +180,29 @@ class ShareButton extends PureComponent {
       className
     )
 
+    const { 'aria-label': ariaLabel, ...restAdditionalProps } =
+      additionalProps || {}
+
     return (
-      // eslint-disable-next-line jsx-a11y/no-static-element-interactions
-      <div
-        aria-label={network}
-        {...additionalProps}
-        role={role}
-        tabIndex={tabIndex}
+      <button
+        type="button"
+        aria-label={ariaLabel || `Share on ${network}`}
+        {...restAdditionalProps}
+        disabled={disabled}
         onClick={this.onClick}
-        onKeyDown={this.onKeyDown}
         className={classes}
         style={{
+          background: 'none',
+          border: 0,
+          padding: 0,
+          color: 'inherit',
+          cursor: 'pointer',
           ...style,
           ...(disabled ? disabledStyle : {})
         }}
       >
         {children}
-      </div>
+      </button>
     )
   }
 }
