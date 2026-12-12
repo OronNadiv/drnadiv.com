@@ -36,11 +36,7 @@ const PostCard = ({ node, siteUrl }) => {
                 <h1 className="m-0 fw-bold">{title}</h1>
                 <div className="text-black-50 mt-2 d-none d-sm-block">
                   <Truncate lines={2} ellipsis={<span>...</span>}>
-                    <div
-                      dangerouslySetInnerHTML={{
-                        __html: node.frontmatter.description || node.excerpt
-                      }}
-                    ></div>
+                    {node.frontmatter.description || node.excerpt}
                   </Truncate>
                 </div>
               </Link>
@@ -48,10 +44,19 @@ const PostCard = ({ node, siteUrl }) => {
               <div className="social d-flex justify-content-between p-0 m-0 bg-transparent">
                 <div className="share">
                   <span>share</span>
-                  <TwitterShareButton url={linkUrl} className="d-inline">
+                  <TwitterShareButton
+                    url={linkUrl}
+                    title={title}
+                    className="d-inline"
+                    additionalProps={{ 'aria-label': 'Share on X' }}
+                  >
                     <i className="fa-brands fa-x-twitter" />
                   </TwitterShareButton>
-                  <FacebookShareButton url={linkUrl} className="d-inline">
+                  <FacebookShareButton
+                    url={linkUrl}
+                    className="d-inline"
+                    additionalProps={{ 'aria-label': 'Share on Facebook' }}
+                  >
                     <i className="fa-brands fa-facebook-f" />
                   </FacebookShareButton>
                 </div>

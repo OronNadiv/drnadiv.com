@@ -11,12 +11,16 @@ const Disclaimer = () => {
   const [show, setShow] = useState(false)
 
   const handleAccept = () => {
-    Cookies.set(KEY, VALUE, { expires })
+    Cookies.set(KEY, VALUE, {
+      expires,
+      sameSite: 'Lax',
+      secure: typeof window !== 'undefined' && window.location.protocol === 'https:'
+    })
     setShow(false)
   }
 
   const handleDecline = () => {
-    window.location = 'https://google.com'
+    window.location.assign('https://google.com')
   }
   useEffect(() => {
     Cookies.get(KEY) !== VALUE && setShow(true)
@@ -28,7 +32,7 @@ const Disclaimer = () => {
         <Modal.Title className="text-center">Disclaimer</Modal.Title>
       </Modal.Header>
 
-      <Modal.Body className="text-justify">
+      <Modal.Body>
         <p className="mb-2">
           This website does not provide medical advice. It is intended for
           informational purposes only. It is not a substitute for professional
