@@ -15,7 +15,7 @@ Your 6-month-old is ready to explore eating, can sleep on her own, and is going 
 
 ## Nutrition
 
-It's time to start your baby on solids if you haven't already! I recommend starting with different vegetable and fruit purees, but there is no clear order to introducing foods. The most important thing is to keep it texture appropriate.
+[It's time to start your baby on solids if you haven't already!](https://mydoctor.kaiserpermanente.org/ncal/Images/Nutr_Healthy-Eating-Babies-Guidelines-For-Starting-Solids-2017_tcm75-2409531.pdf) I recommend starting with different vegetable and fruit purees, but there is no clear order to introducing foods. The most important thing is to keep it texture appropriate.
 
 Be sure to incorporate **iron rich foods** (fortified baby cereal, lentils, beans, tofu, leafy greens) early on especially if you have been exclusively breastfeeding! Please also continue to give your baby a Vitamin D supplement if you are breastfeeding.
 
