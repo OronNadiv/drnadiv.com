@@ -12,7 +12,7 @@ tags:
 
 My daughter often comes home complaining that other kids have yummier lunches than her (granola bars, cookies, juice, etc). And I know the pain of packing a wholesome lunch and having it come back untouched. It’s so hard to avoid the ubiquity of processed, sugar-laden foods--they are everywhere and we eat WAY too much of them!
 
-I am a big fan of [That Sugar Film](https://thatsugarmovement.com/), [Fed Up](https://fedupmovie.com/), and Michael Pollan’s [In Defense of Food](https://www.imdb.com/title/tt4785640/).
+I am a big fan of [That Sugar Film](https://thatsugarmovement.com/), [Fed Up](https://en.wikipedia.org/wiki/Fed_Up_%28film%29), and Michael Pollan’s [In Defense of Food](https://www.imdb.com/title/tt4785640/).
 
 Pollan really says it best: **“Eat Food. Not Too Much. Mostly Plants.”**
 
@@ -21,7 +21,7 @@ The American Academy of Pediatrics recommends the following:
 - Children under age 2 should not have any added sugars
 - Children 2 and over should have **no more than** 25 grams (6 teaspoons) daily
 
-Most younger children should actually have less than this, no more than 5% of their [total energy intake (which varies based on age/sex/activity level)](https://health.gov/dietaryguidelines/2015/guidelines/appendix-2/). So a two-year-old who eats 1000 calories per day should have no more than 50 calories from sugar:
+Most younger children should actually have less than this, no more than 5% of their [total energy intake (which varies based on age/sex/activity level)](https://www.healthychildren.org/English/healthy-living/nutrition/Pages/Energy-In-Recommended-Food-Drink-Amounts-for-Children.aspx). So a two-year-old who eats 1000 calories per day should have no more than 50 calories from sugar:
 
 - 1 gram sugar = 4 calories
 - Max sugar intake for 2 year old = 12.5 grams = ~ 3 teaspoons

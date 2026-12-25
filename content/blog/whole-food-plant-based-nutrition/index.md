@@ -16,7 +16,7 @@ I am excited to share my thoughts with you about the health and environmental be
 - To eat mostly plant-based foods (fruits, vegetables, legumes and grains) and minimize or avoid animal based foods (beef, poultry, eggs, dairy, fish)
 - To eat predominantly whole foods and avoid highly processed and sugary foods. This means limiting/avoiding eating food with more than five ingredients or ingredients that are hard to understand/pronounce
 
-As an example of a whole foods plant-based diet, I would like to share [Canada's Nutrition Guidelines](https://food-guide.canada.ca/en/):
+As an example of a whole foods plant-based diet, I would like to share [Canada's Nutrition Guidelines](https://www.canada.ca/en/health-canada/services/food-guide.html):
 
 ![Canada's Food Guide](./visual_en.png)
 

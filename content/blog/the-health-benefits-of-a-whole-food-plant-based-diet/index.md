@@ -18,13 +18,13 @@ In this post, I'd like to share the health benefits of plant-based diets for chi
 
 `youtube: O7ijukNzlUg`
 
-More people are learning about whole food plant-based diets thanks to documentaries such as ["Forks Over Knives"](https://www.forksoverknives.com/) and books like ["How Not to Die"](https://nutritionfacts.org/book/how-not-to-die/). Dr. Michael Gregor discusses the evidence behind plant-based nutrition and has a wealth of information on his web site, [nutritionfacts.org](nutritionfacts.org).
+More people are learning about whole food plant-based diets thanks to documentaries such as ["Forks Over Knives"](https://www.forksoverknives.com/) and books like ["How Not to Die"](https://nutritionfacts.org/book/how-not-to-die/). Dr. Michael Gregor discusses the evidence behind plant-based nutrition and has a wealth of information on his web site, [nutritionfacts.org](https://nutritionfacts.org/).
 
 **While the recommendations in this and similar documentaries and books present an all or nothing approach, making small step-by-step changes can be very helpful for our children's health. It doesn't have to be all or nothing.** My goal in this post is to present the health benefits of a plant-centered diet and emphasize the safety of a well-planned plant-based diet for children of all ages.
 
 In addition to preventing chronic diseases such as heart disease and diabetes, eating more plant-based foods affects whether our children develop many of the diseases of childhood.
 
-- Eating more fruits and vegetables has been associated with a [decreased risk of asthma](https://www.unboundmedicine.com/medline/citation/24947126/full_citation)
+- Eating more fruits and vegetables has been associated with a [decreased risk of asthma](https://pubmed.ncbi.nlm.nih.gov/24947126/)
 
 - Plant-based diets are rich in healthy vitamins and minerals which promote a healthy immune system, thereby reducing the risk of infections
 
@@ -32,6 +32,6 @@ In addition to preventing chronic diseases such as heart disease and diabetes, e
 
 ### Additional Reading and Learning
 
-- [_Nourish_](https://nourishthebook.com/) is a recently published book (November 2020) written by a pediatrician and a dietician that very thoroughly describes the myriad benefits of eating more plant-based foods, explains the evidence behind their recommendations, provides clear dietary guidelines and includes a section with recipes.
+- [_Nourish_](https://www.amazon.com/Nourish-Definitive-Plant-Based-Families-Connection/dp/0757323626) is a recently published book (November 2020) written by a pediatrician and a dietician that very thoroughly describes the myriad benefits of eating more plant-based foods, explains the evidence behind their recommendations, provides clear dietary guidelines and includes a section with recipes.
 - [Pediatric Plant-Based Nutrition Quick Start Guide](https://plantricianproject.org/quickstartguide) is a briefer informational guide written by pediatricians and dieticians discussing the health benefits of a plant-based diet with practical tips on how to feed your children, also including recipes.
 - [The Physicians Commitee for Responsible Medicine](https://www.pcrm.org/good-nutrition/nutrition-for-kids) on good nutrition for kids

@@ -32,7 +32,7 @@ Feeling inspired to try more plant-based foods in your family's diet? I'd like y
 
 ## HELPFUL RESOURCES
 
-- [_Nourish_](https://nourishthebook.com/) is a recently published book (November 2020) written by a pediatrician and a dietician that very thoroughly describes the myriad benefits of eating more plant-based foods, explains the evidence behind their recommendations, provides clear dietary guidelines and includes a section with recipes.
+- [_Nourish_](https://www.amazon.com/Nourish-Definitive-Plant-Based-Families-Connection/dp/0757323626) is a recently published book (November 2020) written by a pediatrician and a dietician that very thoroughly describes the myriad benefits of eating more plant-based foods, explains the evidence behind their recommendations, provides clear dietary guidelines and includes a section with recipes.
 
 `youtube: 8Y8-V2BexxI`
 
