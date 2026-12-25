@@ -6,10 +6,10 @@ description: 'Newborns are undoubtedly terrifying, especially if you are a first
 featuredImage: './Ella1.jpg'
 category: well_child_tips
 tags:
-  - newborns
-  - links
   - breastfeeding
   - development
+  - newborns
+  - resources
 ---
 
 Newborns are undoubtedly **terrifying**, especially if you are a **first time parent**. Everything is so **NEW**: day-night reversal, pimply/greasy skin, endless gas, noisy breathing, why do they need so much sleep?!

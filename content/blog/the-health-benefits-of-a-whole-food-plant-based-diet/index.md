@@ -6,8 +6,10 @@ description: 'A well-planned plant-based diet is health-promoting and safe for c
 featuredImage: './child-559415_1920.jpg' #https://pixabay.com/photos/child-eating-corn-health-kid-boy-559415/
 category: nutrition
 tags:
-  - plant-based
+  - asthma
+  - constipation
   - nutrition
+  - plant-based
 ---
 
 **The best gift we can give our children is healthy nutrition from the start. I am a pediatrician because I strongly believe in prevention, and healthy nutrition is the best way to set our children up for healthy lives as adults**. Habits start when children are young, and taste preferences form in infancy. I love being able to speak to parents about [starting their babies on solids](https://www.drnadiv.com/6-to-12-months/). If babies and toddlers grow up eating a wide variety of healthy foods, they will continue those healthy eating habits throughout their lives.

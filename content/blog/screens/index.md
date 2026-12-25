@@ -6,8 +6,9 @@ description: "Babies, toddlers and kids are exposed to screens early and often, 
 featuredImage: './photo-1576633587217-5c9b4930956b.jpeg'
 category: mind_body_health
 tags:
+  - development
+  - resources
   - screens
-  - media
 ---
 
 - [Dr. Dimitri Christakis on Screen Time and Development](https://www.youtube.com/watch?v=BoT7qH_uVNo): Enlightening Ted Talk on how screens are affecting childhood development and attention

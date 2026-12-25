@@ -6,7 +6,9 @@ description: 'How To Provide Optimal Nutrition While Feeding Children a Plant-Ba
 featuredImage: './featured.jpg'
 category: nutrition
 tags:
+  - dairy
   - nutrition
+  - picky_eating
   - plant-based
 ---
 

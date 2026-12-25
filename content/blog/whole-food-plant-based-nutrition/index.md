@@ -6,9 +6,9 @@ description: 'I have been vegetarian for over twenty years, and although I knew 
 featuredImage: './strawberry-619397_1920.jpg' #https://pixabay.com/photos/strawberry-show-red-finger-hand-619397/
 category: nutrition
 tags:
+  - environment
   - nutrition
   - plant-based
-  - dairy
 ---
 
 I am excited to share my thoughts with you about the health and environmental benefits of a whole foods plant based diet! First, I'd like to explain what I mean by a whole foods plant-based diet. Essentially, the goals are twofold:
