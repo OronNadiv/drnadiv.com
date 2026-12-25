@@ -54,7 +54,8 @@ const PostsSidebar = ({ posts, profileImage }) => {
         husband and two daughters. In my free time, I enjoy exercise of any
         kind, eating and cooking plant-based foods, being with my family,
         spending time in nature, reading and participating in book clubs,
-        photography, and traveling.
+        photography, and traveling.{' '}
+        <Link to="/intro/">Read more in my introduction.</Link>
       </p>
 
       <div className="mt-3 blog_sidebar rounded text-center">
