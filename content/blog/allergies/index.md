@@ -30,6 +30,6 @@ If your child continues to have troublesome symptoms (such as nighttime cough, e
 
 To learn how to give your children over-the-counter allergy medicines, please see this [guide](https://mydoctor.kaiserpermanente.org/ncal/article/index.html?article_id=1278756&co=%2Fregions%2Fncal)
 
-[Overview of Allergy Symptoms, Treatment, and Prevention](https://mydoctor.kaiserpermanente.org/ncal/structured-content/Condition_Allergic_Rhinitis_in_Children_-_Pedi_Allergy.xml?co=%2Fregions%2Fncal)
+[Overview of Allergy Symptoms, Treatment, and Prevention](https://mydoctor.kaiserpermanente.org/ncal/structured-content/seasonal-allergies-allergic-rhinitis-in-children-823226)
 
 See more detailed information and videos from the [Asthma and Allergy Foundation of America](https://www.aafa.org/) and the [American Academy of Allergy Asthma and Immunology](https://www.aaaai.org/)

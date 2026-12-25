@@ -69,8 +69,8 @@ Other fun diaper finds!
 - [**Baby 411: Handy Reference Book Written by a Pediatrician**](https://www.draribrown.com/books/baby-411/)
 - [Vaccines for Parents and Other Caregivers](https://www.cdc.gov/vaccines/pregnancy/family-caregivers/index.html)
 
-- [TPMG's Guide To Newborn Care](https://mydoctor.kaiserpermanente.org/ncal/structured-content/#/Health_Topic_Newborn_Care_Bathing_and_Changing_Your_Baby_-_Pediatrics.xml)
+- [TPMG's Guide To Newborn Care](https://mydoctor.kaiserpermanente.org/ncal/pregnancy/topics/newborn-care)
 
-- [Healthy Kids Healthy Futures Handouts](https://mydoctor.kaiserpermanente.org/ncal/structured-content/Health_Topic_Well_Child_Visits_Birth_to_12.xml?co=%2Fregions%2Fncal)
+- [Healthy Kids Healthy Futures Handouts](https://mydoctor.kaiserpermanente.org/ncal/structured-content/well-child-visits-birth-to-12-years-64086)
 
-- [Normal Infant and Toddler Development](https://mydoctor.kaiserpermanente.org/ncal/structured-content/#/Health_Topic_Infants_Toddlers_-_Normal_Growth_Development_-_Staying_Healthy.xml)
+- [Normal Infant and Toddler Development](https://mydoctor.kaiserpermanente.org/ncal/structured-content/growth-and-development-ages-0-to-5-181739)
