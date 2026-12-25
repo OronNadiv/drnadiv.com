@@ -2,6 +2,28 @@
   "hosting": {
     "public": "public",
     "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+    "redirects": [
+      {
+        "source": "/categories/about_me",
+        "destination": "/intro/",
+        "type": 301
+      },
+      {
+        "source": "/categories/about_me/",
+        "destination": "/intro/",
+        "type": 301
+      },
+      {
+        "source": "/categories/general_information",
+        "destination": "/categories/well_child_tips/",
+        "type": 301
+      },
+      {
+        "source": "/categories/general_information/",
+        "destination": "/categories/well_child_tips/",
+        "type": 301
+      }
+    ],
     "headers": [
       {
         "source": "**",
