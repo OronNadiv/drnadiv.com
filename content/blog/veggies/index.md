@@ -8,7 +8,7 @@ category: nutrition
 tags:
   - nutrition
   - picky_eating
-  - vegetables
+  - plant-based
 ---
 
 I spend A LOT of time talking to families about nutrition and I hear one comment several times each day:

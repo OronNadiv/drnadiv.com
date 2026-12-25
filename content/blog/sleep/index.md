@@ -6,6 +6,7 @@ description: "From talking to my patients and families, I know that parents STRU
 featuredImage: './Ella15.jpg'
 category: mind_body_health
 tags:
+  - resources
   - sleep
 ---
 

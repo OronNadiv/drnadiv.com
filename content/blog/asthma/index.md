@@ -6,9 +6,9 @@ description: "Many children suffer from asthma and it's important for families t
 featuredImage: './child-with-spacer.png' #https://blogs.ohsu.edu/doernbecher/files/2013/06/child-with-spacer.jpg
 category: common_health_concerns
 tags:
-  - asthma
-  - inhalers
   - allergies
+  - asthma
+  - medications
 ---
 
 ## Living With Asthma

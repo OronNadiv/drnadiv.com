@@ -7,9 +7,12 @@ featuredImage: './green-grass-grassland-outdoor-landscape-nature.jpg' #https://w
 category: well_child_tips
 tags:
   - breastfeeding
-  - nutrition
+  - dairy
+  - dental_health
   - development
-  - screens
+  - nutrition
+  - picky_eating
+  - sugar
 ---
 
 Happy Birthday!

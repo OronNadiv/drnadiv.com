@@ -6,10 +6,9 @@ description: 'We are taught from an early age to "drink our milk" for strong bon
 featuredImage: './glass-1587258_1920.jpg' #https://pixabay.com/photos/glass-milk-white-cow-s-milk-pour-a-1587258/
 category: nutrition
 tags:
-  - nutrition
-  - cow's_milk
   - dairy
-  - plant-based_diet
+  - nutrition
+  - plant-based
 ---
 
 We are taught from an early age to "drink our milk" for strong bones. While cow's milk is a good source of calcium, I would like to encourage you to re-think whether this is the right calcium source for your children.

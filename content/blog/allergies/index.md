@@ -7,7 +7,8 @@ featuredImage: './allergy-medical-allergic-allergen.jpg' #https://www.pxfuel.com
 category: common_health_concerns
 tags:
   - allergies
-  - otc_dosing
+  - asthma
+  - medications
 ---
 
 # All About Environmental Allergies

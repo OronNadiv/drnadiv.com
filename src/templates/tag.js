@@ -8,11 +8,10 @@ import Section3 from '../components/section-3'
 const mainImage = '/images/main.png'
 
 const formatTagName = (tag) =>
-  _s(tag || '')
+  _s((tag || '').replace(/_/g, ' '))
     .clean()
     .titleize()
     .value()
-    .replace(/_/g, ' ')
 
 const TagTemplate = ({ location, pageContext, data }) => {
   const tag = formatTagName(pageContext.tag)

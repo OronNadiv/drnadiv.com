@@ -7,8 +7,9 @@ featuredImage: './8215398958_31e5d15d30_o.jpg' #https://www.flickr.com/photos/wa
 category: common_health_concerns
 tags:
   - constipation
+  - dairy
   - nutrition
-  - abdominal_pain
+  - picky_eating
 ---
 
 The ubiquity of refined processed foods, "kid's meals," and "picky eaters" often leads to constipation. **Many children have hard or painful poops and/or strain to have a bowel movement. Over time, this can cause a variety of medical issues including abdominal pain, stool leakage (encopresis), bladder infections, bed wetting, and anal fissues/hemorrhoids.**
