@@ -20,6 +20,6 @@ tags:
 
 - [CDC Screen Time Infographics For Big Kids](https://www.cdc.gov/nccdphp/dnpao/multimedia/infographics/getmoving.html): Colorful infographics that point out the ACTUAL versus RECOMMENDED screen time habits for kids
 
-- [AAP Family Media Plan](https://www.healthychildren.org/English/media/Pages/default.aspx): Where do we go from here? How to make changes in your own family
+- [AAP Family Media Plan](https://www.healthychildren.org/english/fmp/pages/mediaplan.aspx): Where do we go from here? How to make changes in your own family
 
 ![recommendations for screen time for kids](./Screen-time-graphic-768x1015.jpg)
