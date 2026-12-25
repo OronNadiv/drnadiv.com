@@ -14,6 +14,7 @@ exports.onCreateWebpackConfig = ({ stage, actions }) => {
       zlib: 'commonjs zlib',
       url: 'commonjs url',
       assert: 'commonjs assert',
+      async_hooks: 'commonjs async_hooks',
       fs: 'commonjs fs',
       path: 'commonjs path'
     }

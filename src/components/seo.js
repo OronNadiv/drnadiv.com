@@ -10,7 +10,14 @@ import PropTypes from 'prop-types'
 
 import { useStaticQuery, graphql } from 'gatsby'
 
-function Seo({ description, lang, meta, title, image, children }) {
+function Seo({
+  description = '',
+  lang = 'en',
+  meta = [],
+  title,
+  image,
+  children
+}) {
   const { site } = useStaticQuery(graphql`
     query {
       site {
@@ -80,12 +87,6 @@ function Seo({ description, lang, meta, title, image, children }) {
       {children}
     </>
   )
-}
-
-Seo.defaultProps = {
-  lang: 'en',
-  meta: [],
-  description: ''
 }
 
 Seo.propTypes = {
