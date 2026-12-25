@@ -14,7 +14,7 @@ tags:
 
 Newborns are undoubtedly **terrifying**, especially if you are a **first time parent**. Everything is so **NEW**: day-night reversal, pimply/greasy skin, endless gas, noisy breathing, why do they need so much sleep?!
 
-[I recommend that all first time parents check out this **Kaiser Video Series For New Parents**](https://mydoctor.kaiserpermanente.org/ncal/healthtools/#/?id=935218)
+[I recommend that all first time parents check out this **Kaiser Video Series For New Parents**](https://mydoctor.kaiserpermanente.org/ncal/video/caring-for-your-newborn-video-1600408/bringing-baby-home)
 
 ## A Few Fun Facts
 

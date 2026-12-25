@@ -45,6 +45,6 @@ Here are a few ideas to help encourage healthy eating:
 1. Have family meals where everyone eats the same foods
 1. Parents choose what to serve and when to offer meals and kids choose when and how much to eat
 1. Get kids involved in shopping, preparing and cooking food
-1. Make it an adventure! Check out [Adventures in Veggieland](https://www.amazon.com/Adventures-Veggieland-Vegetables-Activities-Recipes-ebook/dp/B06XPQQQ7P/)
+1. Make it an adventure! Check out [Adventures in Veggieland](https://www.youtube.com/playlist?list=PLJgmpMKz44n7HU0IICQCm1pP-XOD7HWPc)
 
 My eight-year-old daughter and I have an ongoing conversation/negotiation about her added sugar intake. She knows how to read labels and can tell which foods are healthy. I recommend doing this with your kids, too, and figure out how to make small changes to keep their (and your) sugar intake at a healthy level.

@@ -44,8 +44,6 @@ Feeling inspired to try more plant-based foods in your family's diet? I'd like y
 
 `youtube: 1lix5tz3Yys`
 
-- [Veggie Doctor Radio Podcast](https://veggiedoctor.libsyn.com/) is an upbeat, educational podcast featuring Washington-based pediatrician [Dr. Yami](https://www.doctoryami.com/) and a wide range of guests.
-
 - [Plant Based Pediatrician: Jackie Busse, MD](https://www.plantbasedpediatrician.com/) has an [extensive list](https://www.plantbasedpediatrician.com/resources-2) of resources about plant-based nutrition
 
 **In addition to these online resouces, I am here to support and guide you along the way.**

@@ -34,5 +34,4 @@ In addition to preventing chronic diseases such as heart disease and diabetes, e
 
 - [_Nourish_](https://nourishthebook.com/) is a recently published book (November 2020) written by a pediatrician and a dietician that very thoroughly describes the myriad benefits of eating more plant-based foods, explains the evidence behind their recommendations, provides clear dietary guidelines and includes a section with recipes.
 - [Pediatric Plant-Based Nutrition Quick Start Guide](https://plantricianproject.org/quickstartguide) is a briefer informational guide written by pediatricians and dieticians discussing the health benefits of a plant-based diet with practical tips on how to feed your children, also including recipes.
-- [Veggie Doctor Radio Podcast](https://veggiedoctor.libsyn.com/) is an upbeat, educational podcast featuring Washington-based pediatrician [Dr. Yami](https://www.doctoryami.com/) and a wide range of guests.
 - [The Physicians Commitee for Responsible Medicine](https://www.pcrm.org/good-nutrition/nutrition-for-kids) on good nutrition for kids
