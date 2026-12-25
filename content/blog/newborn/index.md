@@ -66,7 +66,7 @@ Other fun diaper finds!
 
 - [**AAP Healthy Children.org**](https://www.healthychildren.org/English/Pages/default.aspx)
 
-- [**Baby 411: Handy Reference Book Written by a Pediatrician**](https://baby411.com)
+- [**Baby 411: Handy Reference Book Written by a Pediatrician**](https://www.draribrown.com/books/baby-411/)
 - [Vaccines for Parents and Other Caregivers](https://www.cdc.gov/vaccines/pregnancy/family-caregivers/index.html)
 
 - [TPMG's Guide To Newborn Care](https://mydoctor.kaiserpermanente.org/ncal/structured-content/#/Health_Topic_Newborn_Care_Bathing_and_Changing_Your_Baby_-_Pediatrics.xml)
