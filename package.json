@@ -8,48 +8,48 @@
     "url": "https://github.com/OronNadiv/drnadiv.com/issues"
   },
   "dependencies": {
-    "@sentry/browser": "^11.27.0",
-    "bootstrap": "^5.3.8",
+    "@sentry/browser": "^11.29.0",
+    "bootstrap": "^5.3.9",
     "classnames": "^2.5.1",
-    "firebase": "^13.5.0",
-    "gatsby": "^5.16.1",
+    "firebase": "^13.5.1",
+    "gatsby": "^5.16.2",
     "gatsby-plugin-categories": "^2.3.7",
-    "gatsby-plugin-image": "^3.16.0",
-    "gatsby-plugin-manifest": "^5.16.0",
-    "gatsby-plugin-sass": "^6.16.0",
-    "gatsby-plugin-sharp": "^5.16.0",
-    "gatsby-plugin-sitemap": "^6.16.0",
+    "gatsby-plugin-image": "^3.16.1",
+    "gatsby-plugin-manifest": "^5.17.0",
+    "gatsby-plugin-sass": "^6.16.1",
+    "gatsby-plugin-sharp": "^5.16.1",
+    "gatsby-plugin-sitemap": "^6.16.1",
     "gatsby-plugin-tags": "^2.3.7",
-    "gatsby-plugin-typography": "^5.16.0",
-    "gatsby-remark-copy-linked-files": "^6.16.0",
+    "gatsby-plugin-typography": "^5.16.1",
+    "gatsby-remark-copy-linked-files": "^6.16.1",
     "gatsby-remark-embed-video": "^3.2.1",
-    "gatsby-remark-images": "^7.16.0",
-    "gatsby-remark-prismjs": "^7.16.0",
-    "gatsby-remark-responsive-iframe": "^6.16.0",
-    "gatsby-remark-smartypants": "^6.16.0",
-    "gatsby-source-filesystem": "^5.16.0",
-    "gatsby-transformer-remark": "^6.16.0",
-    "gatsby-transformer-sharp": "^5.16.0",
-    "js-cookie": "^3.0.5",
+    "gatsby-remark-images": "^7.16.1",
+    "gatsby-remark-prismjs": "^7.16.1",
+    "gatsby-remark-responsive-iframe": "^6.16.1",
+    "gatsby-remark-smartypants": "^6.16.1",
+    "gatsby-source-filesystem": "^5.16.1",
+    "gatsby-transformer-remark": "^6.16.1",
+    "gatsby-transformer-sharp": "^5.16.1",
+    "js-cookie": "^3.0.8",
     "prismjs": "^1.30.0",
     "prop-types": "^15.8.1",
-    "react": "^18.2.0",
+    "react": "^19.3.1",
     "react-bootstrap": "^2.10.10",
-    "react-dom": "^18.2.0",
+    "react-dom": "^19.3.1",
     "react-scroll": "^1.9.3",
     "react-scroll-up": "^1.4.0",
     "react-truncate": "^2.4.0",
     "react-typography": "^0.16.23",
-    "sass": "^1.99.0",
+    "sass": "^2.3.0",
     "typography": "^0.16.24",
     "typography-theme-wordpress-2016": "^0.16.19",
-    "underscore": "^1.13.8",
+    "underscore": "^1.13.9",
     "underscore.string": "^3.3.6"
   },
   "devDependencies": {
     "eslint-plugin-react": "^7.37.5",
-    "neostandard": "^0.13.0",
-    "prettier": "^3.8.3"
+    "neostandard": "^0.14.2",
+    "prettier": "^3.10.3"
   },
   "homepage": "https://github.com/OronNadiv/drnadiv.com#readme",
   "keywords": [
@@ -74,7 +74,11 @@
     "deploy": "npm run build && firebase deploy --only hosting"
   },
   "overrides": {
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sass": "^2.3.0",
+    "gatsby-plugin-sass": {
+      "sass-loader": "^17.2.0"
+    }
   }
 }

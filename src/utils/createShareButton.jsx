@@ -214,18 +214,21 @@ function createShareButton(
   propTypes,
   defaultProps = {}
 ) {
-  const CreatedButton = React.forwardRef((props, ref) => (
-    <ShareButton
-      {...props}
-      ref={ref}
-      network={network}
-      networkLink={link}
-      opts={optsMap(props)}
-    />
-  ))
+  const CreatedButton = React.forwardRef((props, ref) => {
+    const mergedProps = { ...defaultProps, ...props }
+    return (
+      <ShareButton
+        {...mergedProps}
+        ref={ref}
+        network={network}
+        networkLink={link}
+        opts={optsMap(mergedProps)}
+      />
+    )
+  })
 
+  CreatedButton.displayName = `createShareButton(${network})`
   CreatedButton.propTypes = propTypes
-  CreatedButton.defaultProps = defaultProps
 
   return CreatedButton
 }

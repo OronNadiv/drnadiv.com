@@ -1,4 +1,4 @@
-@import '../components/section-3.scss';
+@use '../components/section-3.scss';
 
 // Mixins
 @mixin transition($property: all, $duration: 300ms, $animate: linear, $delay:0s) {
