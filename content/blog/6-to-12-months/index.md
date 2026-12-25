@@ -82,7 +82,7 @@ Read to your baby every day. Give him lots of floor time with new and interestin
 
 Your baby is going to be mobile before you know it! And once she starts to move, there will be no stopping her!
 
-**Program the [Poison Control Number](https://www.poison.org/18002221222) into your phone 1-800-222-1222 now!**
+**Program the [Poison Control Number](https://www.poison.org) into your phone 1-800-222-1222 now!**
 
 ### [Childproofing](https://www.parents.com/toddlers-preschoolers/safety/toddlerproofing/home-safe-home-childproof-your-home-room-by-room/) and constant supervision are essential!
 
