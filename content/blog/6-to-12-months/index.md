@@ -88,7 +88,7 @@ Your baby is going to be mobile before you know it! And once she starts to move,
 
 **Program the [Poison Control Number](https://www.poison.org) into your phone 1-800-222-1222 now!**
 
-### [Childproofing](https://www.parents.com/toddlers-preschoolers/safety/toddlerproofing/home-safe-home-childproof-your-home-room-by-room/) and constant supervision are essential!
+### [Childproofing](https://www.parents.com/baby/safety/babyproofing/babyproofing-your-home-from-top-to-bottom/) and constant supervision are essential!
 
 ![Safe kids home safety infographic](safe_kids_home_safety_infographic_v3-page-001.jpg)
 
