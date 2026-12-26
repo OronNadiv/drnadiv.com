@@ -12,7 +12,7 @@ tags:
 
 My daughter often comes home complaining that other kids have yummier lunches than her (granola bars, cookies, juice, etc). And I know the pain of packing a wholesome lunch and having it come back untouched. It’s so hard to avoid the ubiquity of processed, sugar-laden foods--they are everywhere and we eat WAY too much of them!
 
-I am a big fan of [That Sugar Film](https://www.imdb.com/title/tt3892434/), [Fed Up](https://en.wikipedia.org/wiki/Fed_Up_%28film%29), and Michael Pollan’s [In Defense of Food](https://www.imdb.com/title/tt4785640/).
+I am a big fan of [That Sugar Film](https://www.imdb.com/title/tt3892434/), [Fed Up](https://www.imdb.com/title/tt2381335/), and Michael Pollan’s [In Defense of Food](https://www.imdb.com/title/tt4785640/).
 
 Pollan really says it best: **“Eat Food. Not Too Much. Mostly Plants.”**
 
