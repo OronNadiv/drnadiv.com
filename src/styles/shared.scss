@@ -104,6 +104,10 @@ a:hover {
   text-decoration: none;
 }
 
+:root {
+  scroll-behavior: auto;
+}
+
 html {
   height: 100%
 }

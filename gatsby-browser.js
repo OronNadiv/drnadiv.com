@@ -44,3 +44,24 @@ export const onClientEntry = () => {
 
 export const wrapRootElement = ({ element }) =>
   React.createElement(ErrorBoundary, null, element)
+
+export const shouldUpdateScroll = ({
+  routerProps: { location },
+  getSavedScrollPosition
+}) => {
+  if (typeof window === 'undefined' || location.hash) {
+    return true
+  }
+
+  const savedPosition = getSavedScrollPosition(location)
+  const targetY = Array.isArray(savedPosition) ? savedPosition[1] || 0 : 0
+
+  const applyScroll = () => {
+    window.scrollTo({ top: targetY, left: 0, behavior: 'instant' })
+  }
+
+  applyScroll()
+  window.requestAnimationFrame(applyScroll)
+
+  return false
+}

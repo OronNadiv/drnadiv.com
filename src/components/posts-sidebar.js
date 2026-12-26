@@ -71,7 +71,7 @@ const PostsSidebar = ({ posts, profileImage }) => {
                 return (
                   <li key={key}>
                     <Link
-                      to={`/categories/${link}`}
+                      to={`/categories/${link}/`}
                       className="text-capitalize"
                     >
                       {text} ({count})
